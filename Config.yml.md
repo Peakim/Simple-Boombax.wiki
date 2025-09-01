@@ -1,4 +1,4 @@
-`## Messages
+## Messages
 MSG-Boombax-Deleted: "&cBoombax deleted"
 ## Boombax Block
 Boombax-Block: "MAGENTA_GLAZED_TERRACOTTA"
@@ -28,4 +28,3 @@ Music3-name: "remix_hunter" ## Name music (Note that your music must be accessib
 Music4-Enabled: true
 Music4-Displayname: "Music 4"
 Music4-name: "remix_sydney"
-`
