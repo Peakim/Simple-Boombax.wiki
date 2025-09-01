@@ -28,3 +28,5 @@ Music3-name: "remix_hunter" ## Name music (Note that your music must be accessib
 Music4-Enabled: true
 Music4-Displayname: "Music 4"
 Music4-name: "remix_sydney"
+
+<img width="1452" height="912" alt="configSimpleBoombax" src="https://github.com/user-attachments/assets/47173229-3762-40d3-adbc-80b5604fdbcf" />
