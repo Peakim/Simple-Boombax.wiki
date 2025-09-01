@@ -2,8 +2,8 @@
 
 
 * /boombax
-* no-permission
-* Description: open gui music on Boombax
+  - no-permission
+   - Description: open gui music on Boombax
 * /simple-boombax-reload
-* Simple-Boombax.reload
-* Description: reload config.yml
+  - Simple-Boombax.reload
+   - Description: reload config.yml
